@@ -1,0 +1,9 @@
+data_ingestion:
+  test_size: 0.6
+
+feature_engg:
+  max_features: 1050
+
+modelling:
+  n_estimators: 180
+  max_depth: 10
