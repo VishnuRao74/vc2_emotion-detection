@@ -1,9 +1,9 @@
 data_ingestion:
-  test_size: 0.6
+  test_size: 0.4
 
 feature_engg:
-  max_features: 1050
+  max_features: 150
 
 modelling:
-  n_estimators: 180
-  max_depth: 10
+  n_estimators: 80
+  max_depth: 9
